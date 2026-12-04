@@ -1,0 +1,20 @@
+{
+  "name": "tableauhyperapi",
+  "package": "tableauhyperapi",
+  "version": "1.0.0",
+  "title": "مكتبة tableauhyperapi — مكتبة tableauhyperapi للغة APL للغة APL",
+  "description": "مكتبة tableauhyperapi للغة APL. كلمات عربية للغة APL تلف حزمة tableauhyperapi.",
+  "entry": "tableauhyperapi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tableauhyperapi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tableauhyperapi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tableauhyperapi"
+}
